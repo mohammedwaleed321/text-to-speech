@@ -1,0 +1,39 @@
+body {
+    background-color: whitesmoke;
+    font-family: monospace;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+.content {
+    background-color: rgb(172, 11, 172);
+    color: white;
+    border-radius: 10px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+textarea {
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    margin: 20px;
+    padding: 10px;
+}
+button {
+    text-align: center;
+    width: 100px;
+    height: 30px;
+    font-size: 18px;
+    color: white;
+    background-color: skyblue;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+button:hover {
+    opacity: 0.8;
+}
